@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vio Grab | Ultimate Video & Reels Downloader</title>
+    <meta name="description" content="The ultimate video downloader for your daily scroll. ⚡ Save Instagram Reels, YouTube Videos, and TikToks in high quality instantly. No ads, no BS, just pure speed.">
+    <meta name="keywords" content="instagram reels downloader, youtube video downloader, download shorts, free video downloader, fast downloader">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1 class="logo">Vio<span> Grab</span></h1>
+            <p class="tagline">Spot it. Grab it. Save it. ⚡</p>
+        </header>
+
+        <main class="downloader-box">
+            <p class="instruction">Paste your Reel, Short, or Video link below 👇</p>
+            
+            <div class="input-group">
+                <input type="text" id="video-url" placeholder="https://www.instagram.com/reel/..." autocomplete="off">
+                <button id="download-btn">Download!</button>
+            </div>
+
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Fetching your media... hang tight! 🚀</p>
+            </div>
+
+            <div id="result-container" class="hidden">
+                <div class="video-preview">
+                    <p class="success-msg">✨ Video Found! Ready to save.</p>
+                </div>
+                <a href="#" id="save-link" target="_blank" download class="save-btn">Download High Quality</a>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made for the daily scroll. 100% Free & Fast.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
